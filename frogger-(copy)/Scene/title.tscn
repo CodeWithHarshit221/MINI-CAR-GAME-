@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://dwpcxkt6ab21o"]
+
+[ext_resource type="FontFile" uid="uid://dr201ov4c76pb" path="res://fonts/Crackman.otf" id="1_gcboo"]
+[ext_resource type="Script" uid="uid://b363wf3xpod5j" path="res://Scene/title.gd" id="1_nn2l1"]
+[ext_resource type="Texture2D" uid="uid://bkgrir378horu" path="res://graphics/player/player_simple.png" id="2_nn2l1"]
+[ext_resource type="FontFile" uid="uid://hqpa84d2dqvp" path="res://fonts/Better VCR 9.0.1.ttf" id="3_5qay0"]
+
+[node name="Title" type="Control" unique_id=1342025378]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_nn2l1")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=577763188]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.4
+anchor_bottom = 0.2
+offset_right = 765.0
+offset_bottom = 572.0
+color = Color(0.44968557, 0.0013554582, 0.6427128, 1)
+
+[node name="Label" type="Label" parent="." unique_id=274268763]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -352.5
+offset_top = -144.0
+offset_right = 352.5
+offset_bottom = -200.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_gcboo")
+theme_override_font_sizes/font_size = 140
+text = "CAR GAME"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1079495309]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -50.0
+offset_top = -50.0
+offset_right = 50.0
+offset_bottom = 50.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_nn2l1")
+
+[node name="Label2" type="Label" parent="." unique_id=926147983]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -129.0
+offset_top = 69.0
+offset_right = 134.0
+offset_bottom = 138.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_5qay0")
+theme_override_font_sizes/font_size = 25
+text = "high score 123
+"
+horizontal_alignment = 1
